@@ -1,0 +1,28 @@
+{
+    "id": "B99FA065",
+    "path": null,
+    "project_path": null,
+    "type": "object_explorer",
+    "hash": "0",
+    "contents": "",
+    "dirty": false,
+    "created": 1761350408109.0,
+    "source_on_save": false,
+    "relative_order": 4,
+    "properties": {
+        "id": "48093885954e401e8b18bcf5c6e909a6",
+        "name": "bases",
+        "title": "bases",
+        "language": "R",
+        "source_window_id": "",
+        "Source": "Source"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 98293676766408,
+    "encoding": "",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1761350408109,
+    "read_only": false,
+    "read_only_alternatives": []
+}
